@@ -16,7 +16,7 @@ jobs:
         shard: [1, 2]
 
     env:
-      BASE_URL: ${{ secrets.BASE_URL }}
+      BASE_URL: https://thedappled.com
       ASSIGNMENT_TOKEN: ${{ secrets.ASSIGNMENT_TOKEN }}
       ASSIGNMENT_TOKEN_annot: ${{ secrets.ASSIGNMENT_TOKEN_ANNOT }}
       UI_LOGIN_URL: ${{ secrets.UI_LOGIN_URL }}
@@ -46,11 +46,8 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
 
-    - name: Run Tagged Tests
-      run: npx playwright test --grep "@fast|@slow"
-
-    - name: Run Smoke Tests
-      run: npx playwright test --grep "@smoke" --shard=${{ matrix.shard }}/2
+    - name: Run Playwright Tests
+      run: npx playwright test --shard=${{ matrix.shard }}/2
 
     - uses: actions/upload-artifact@v5
       if: ${{ !cancelled() }}

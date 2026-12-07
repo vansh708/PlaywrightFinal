@@ -17,8 +17,8 @@ test.describe("first test block ", ()=>{
     test("Mismatched passwords show an error",async({page})=>{
     const signup = new SignupPage(page);
     await signup.navigate();
-    await signup.name.fill('Sneha');
-    await signup.email.fill('sneha@gmail.com');
+    await signup.name.fill('vansh');
+    await signup.email.fill('vansh@gmail.com');
     await signup.password.fill('Test@1234');
     await signup.confirmPassword.fill('Test@123245');
     await signup.terms.check();
@@ -29,8 +29,8 @@ test.describe("first test block ", ()=>{
 test("Valid details + terms show the success message",async({page})=>{
     const signup = new SignupPage(page);
     await signup.navigate();
-    await signup.name.fill('Sneha');
-    await signup.email.fill('sneha@gmail.com');
+    await signup.name.fill('vansh');
+    await signup.email.fill('vansh@gmail.com');
     await signup.password.fill('Test@1235');
     await signup.confirmPassword.fill('Test@1235');
     await signup.terms.check();
