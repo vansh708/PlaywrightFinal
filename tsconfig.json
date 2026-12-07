@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": [
+    "e2e/**/*.ts",
+    "fixture/**/*.ts",
+    "playwright.config.ts"
+, "pages/practice-page.ts"  ]
+}

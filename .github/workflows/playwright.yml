@@ -1,0 +1,60 @@
+
+name: Playwright Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        shard: [1, 2]
+
+    env:
+      BASE_URL: ${{ secrets.BASE_URL }}
+      ASSIGNMENT_TOKEN: ${{ secrets.ASSIGNMENT_TOKEN }}
+      ASSIGNMENT_TOKEN_annot: ${{ secrets.ASSIGNMENT_TOKEN_ANNOT }}
+      UI_LOGIN_URL: ${{ secrets.UI_LOGIN_URL }}
+      UI_SIGNUP_URL: ${{ secrets.UI_SIGNUP_URL }}
+      PAGE_OBJECTS_ASSIGNMENT_TOKEN: ${{ secrets.PAGE_OBJECTS_ASSIGNMENT_TOKEN }}
+      FIXTURE_ASSIGNMENT_TOKEN: ${{ secrets.FIXTURE_ASSIGNMENT_TOKEN }}
+      SHOP_ASSIGNMENT_TOKEN: ${{ secrets.SHOP_ASSIGNMENT_TOKEN }}
+      PAGE_OBJECTS_SHOP_EMAIL: ${{ secrets.PAGE_OBJECTS_SHOP_EMAIL }}
+      PAGE_OBJECTS_SHOP_PASSWORD: ${{ secrets.PAGE_OBJECTS_SHOP_PASSWORD }}
+      CROSS_BROWSER_SHOP_EMAIL: ${{ secrets.CROSS_BROWSER_SHOP_EMAIL }}
+      CROSS_BROWSER_SHOP_PASSWORD: ${{ secrets.CROSS_BROWSER_SHOP_PASSWORD }}
+      DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
+      DEMO_EMAIL: ${{ secrets.DEMO_EMAIL }}
+      INVALID_DEMO_PASSWORD: ${{ secrets.INVALID_DEMO_PASSWORD }}
+
+    steps:
+
+    - uses: actions/checkout@v6
+
+    - uses: actions/setup-node@v6
+      with:
+        node-version: lts/*
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Install Playwright Browsers
+      run: npx playwright install --with-deps
+
+    - name: Run Tagged Tests
+      run: npx playwright test --grep "@fast|@slow"
+
+    - name: Run Smoke Tests
+      run: npx playwright test --grep "@smoke" --shard=${{ matrix.shard }}/2
+
+    - uses: actions/upload-artifact@v5
+      if: ${{ !cancelled() }}
+      with:
+        name: playwright-report-${{ matrix.shard }}
+        path: playwright-report/
+        retention-days: 30
