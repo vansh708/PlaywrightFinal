@@ -18,9 +18,8 @@ jobs:
     env:
       BASE_URL: https://thedappled.com
       ASSIGNMENT_TOKEN: ${{ secrets.ASSIGNMENT_TOKEN }}
-      ASSIGNMENT_TOKEN_annot: ${{ secrets.ASSIGNMENT_TOKEN_ANNOT }}
-      UI_LOGIN_URL: ${{ secrets.UI_LOGIN_URL }}
-      UI_SIGNUP_URL: ${{ secrets.UI_SIGNUP_URL }}
+      UI_LOGIN_URL: https://thedappled.com/testing/ui-automation/login
+      UI_SIGNUP_URL: https://thedappled.com/testing/ui-automation/signup
       PAGE_OBJECTS_ASSIGNMENT_TOKEN: ${{ secrets.PAGE_OBJECTS_ASSIGNMENT_TOKEN }}
       FIXTURE_ASSIGNMENT_TOKEN: ${{ secrets.FIXTURE_ASSIGNMENT_TOKEN }}
       SHOP_ASSIGNMENT_TOKEN: ${{ secrets.SHOP_ASSIGNMENT_TOKEN }}
