@@ -28,6 +28,8 @@ test.describe('Sign up', () => {
         await signup.submitButton.click();
         await expect(signup.confirmError).toBeVisible();
 
+        
+
     });
 
     test('Valid details and terms show the success message', async ({ page }) => {

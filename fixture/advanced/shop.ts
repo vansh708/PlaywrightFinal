@@ -47,7 +47,7 @@ export const shopTest = base.extend<
       assignmentUrl('/testing/fixtures-advanced/lab', 'FIXTURE_ASSIGNMENT_TOKEN')
     );
     url.searchParams.set('currency', currency);
-    await page.goto(url.toString());
+    await page.goto(url.toString(), { waitUntil: 'networkidle' });
 
     await use(page);
   },
