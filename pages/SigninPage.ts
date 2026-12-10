@@ -30,7 +30,8 @@ export class SigninPage {
 
     async navigate() {
         await this.page.goto(
-            requiredUrl('UI_LOGIN_URL')
+            requiredUrl('UI_LOGIN_URL'),
+            { waitUntil: 'networkidle' }
         );
     }
 }

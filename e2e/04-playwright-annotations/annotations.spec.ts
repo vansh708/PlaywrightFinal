@@ -1,11 +1,10 @@
 
 import { test, expect } from '@playwright/test';
-import { practicePage } from '../../pages/practice-page';
-
+import { PracticePage } from '../../pages/practice-page';
 test.describe('annotations practice page', { tag: '@practice' }, () => {
 
   test.beforeEach(async ({ page }) => {
-    await page.goto(practicePage());
+    await new PracticePage(page).navigate();
   });
   test('SAVE10 takes 10% off', {
     tag: '@smoke',
@@ -14,28 +13,29 @@ test.describe('annotations practice page', { tag: '@practice' }, () => {
       description: 'SAVE10 gives 20% off',
     },
   }, async ({ page }) => {
+    const practice = new PracticePage(page);
 
     test.fail();
 
-    await page.getByTestId('coupon-input').fill('SAVE10');
-    await page.getByTestId('coupon-apply').click();
+    await practice.couponInput.fill('SAVE10');
+    await practice.couponApply.click();
 
-    await expect(page.getByTestId('order-total')).toHaveText('$72.00');
+    await expect(practice.orderTotal).toHaveText('$72.00');
   });
 
   test('export CSV', {
     tag: '@regression',
   }, async ({ page }) => {
+    const practice = new PracticePage(page);
 
     test.slow();
 
-    await page.getByTestId('export-button').click();
+    await practice.exportButton.click();
 
-    await expect(page.getByTestId('export-status'))
+    await expect(practice.exportStatus)
       .toHaveText('Export ready', { timeout: 45_000 });
   });
 
-  // 3. Unfinished dark-mode export
   test.fixme('dark-mode export', {
     tag: '@regression',
   }, async ({ page }) => {
@@ -45,6 +45,7 @@ test.describe('annotations practice page', { tag: '@practice' }, () => {
   test('copy link', {
     tag: '@smoke',
   }, async ({ page, browserName }) => {
+    const practice = new PracticePage(page);
 
     test.skip(
       browserName === 'webkit',
@@ -56,9 +57,9 @@ test.describe('annotations practice page', { tag: '@practice' }, () => {
       description: browserName,
     });
 
-    await page.getByTestId('copy-link').click();
+    await practice.copyLink.click();
 
-    await expect(page.getByTestId('copy-status'))
+    await expect(practice.copyStatus)
       .toHaveText('Link copied');
   });
 

@@ -30,6 +30,10 @@ jobs:
       DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
       DEMO_EMAIL: ${{ secrets.DEMO_EMAIL }}
       INVALID_DEMO_PASSWORD: ${{ secrets.INVALID_DEMO_PASSWORD }}
+      SIGNUP_NAME: ${{ secrets.SIGNUP_NAME }}
+      SIGNUP_EMAIL: ${{ secrets.SIGNUP_EMAIL }}
+      SIGNUP_PASSWORD: ${{ secrets.SIGNUP_PASSWORD }}
+      SIGNUP_MISMATCHED_PASSWORD: ${{ secrets.SIGNUP_MISMATCHED_PASSWORD }}
 
     steps:
 
@@ -38,6 +42,37 @@ jobs:
     - uses: actions/setup-node@v6
       with:
         node-version: lts/*
+
+    - name: Validate required GitHub secrets
+      shell: bash
+      run: |
+        required_vars=(
+          ASSIGNMENT_TOKEN
+          DEMO_EMAIL
+          DEMO_PASSWORD
+          INVALID_DEMO_PASSWORD
+          SIGNUP_NAME
+          SIGNUP_EMAIL
+          SIGNUP_PASSWORD
+          SIGNUP_MISMATCHED_PASSWORD
+          PAGE_OBJECTS_ASSIGNMENT_TOKEN
+          PAGE_OBJECTS_SHOP_EMAIL
+          PAGE_OBJECTS_SHOP_PASSWORD
+          SHOP_ASSIGNMENT_TOKEN
+          CROSS_BROWSER_SHOP_EMAIL
+          CROSS_BROWSER_SHOP_PASSWORD
+          FIXTURE_ASSIGNMENT_TOKEN
+        )
+        missing=()
+        for name in "${required_vars[@]}"; do
+          if [[ -z "${!name}" ]]; then
+            missing+=("$name")
+          fi
+        done
+        if (( ${#missing[@]} > 0 )); then
+          printf 'Missing required GitHub Actions secrets: %s\n' "${missing[*]}" >&2
+          exit 1
+        fi
 
     - name: Install dependencies
       run: npm ci

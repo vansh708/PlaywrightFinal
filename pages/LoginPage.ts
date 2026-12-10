@@ -5,7 +5,7 @@ export class LoginPage {
   constructor(private page: Page) {}
 
   async open(url: string) {
-    await this.page.goto(url);
+    await this.page.goto(url, { waitUntil: 'networkidle' });
   }
 
   async signIn(email: string, password: string) {

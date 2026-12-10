@@ -32,7 +32,8 @@ export class SignupPage {
 
   async navigate() {
     await this.page.goto(
-      requiredUrl('UI_SIGNUP_URL')
+      requiredUrl('UI_SIGNUP_URL'),
+      { waitUntil: 'networkidle' }
     );
   }
 }

@@ -1,7 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { SignupPage } from '../../pages/SignupPage';
+import { requiredEnv } from '../../utils/env';
 
-test.describe("first test block ", ()=>{
+test.describe('Sign up', () => {
     test('Empty form shows all five field errors', async ({ page }) => {
         const signup = new SignupPage(page);
         await signup.navigate();
@@ -14,28 +15,30 @@ test.describe("first test block ", ()=>{
 
     });
 
-    test("Mismatched passwords show an error",async({page})=>{
-    const signup = new SignupPage(page);
-    await signup.navigate();
-    await signup.name.fill('vansh');
-    await signup.email.fill('vansh@gmail.com');
-    await signup.password.fill('Test@1234');
-    await signup.confirmPassword.fill('Test@123245');
-    await signup.terms.check();
-    await signup.submitButton.click();
-    await expect(signup.confirmError).toBeVisible();
+    test('Mismatched passwords show an error', async ({ page }) => {
+        const signup = new SignupPage(page);
+        await signup.navigate();
+        await signup.name.fill(requiredEnv('SIGNUP_NAME'));
+        await signup.email.fill(requiredEnv('SIGNUP_EMAIL'));
+        await signup.password.fill(requiredEnv('SIGNUP_PASSWORD'));
+        await signup.confirmPassword.fill(
+            requiredEnv('SIGNUP_MISMATCHED_PASSWORD')
+        );
+        await signup.terms.check();
+        await signup.submitButton.click();
+        await expect(signup.confirmError).toBeVisible();
 
-}); 
-test("Valid details + terms show the success message",async({page})=>{
-    const signup = new SignupPage(page);
-    await signup.navigate();
-    await signup.name.fill('vansh');
-    await signup.email.fill('vansh@gmail.com');
-    await signup.password.fill('Test@1235');
-    await signup.confirmPassword.fill('Test@1235');
-    await signup.terms.check();
-    await signup.submitButton.click();
-    await expect(signup.successMessage).toBeVisible();
+    });
 
-}); 
- })
+    test('Valid details and terms show the success message', async ({ page }) => {
+        const signup = new SignupPage(page);
+        await signup.navigate();
+        await signup.name.fill(requiredEnv('SIGNUP_NAME'));
+        await signup.email.fill(requiredEnv('SIGNUP_EMAIL'));
+        await signup.password.fill(requiredEnv('SIGNUP_PASSWORD'));
+        await signup.confirmPassword.fill(requiredEnv('SIGNUP_PASSWORD'));
+        await signup.terms.check();
+        await signup.submitButton.click();
+        await expect(signup.successMessage).toBeVisible();
+    });
+});
