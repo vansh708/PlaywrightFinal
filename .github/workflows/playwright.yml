@@ -18,6 +18,8 @@ jobs:
     env:
       BASE_URL: https://thedappled.com
       ASSIGNMENT_TOKEN: ${{ secrets.ASSIGNMENT_TOKEN }}
+      ASSIGNMENT_TOKEN_ANNOT: ${{ secrets.ASSIGNMENT_TOKEN_ANNOT }}
+      PARALLEL_RUNS_ASSIGNMENT_TOKEN: ${{ secrets.PARALLEL_RUNS_ASSIGNMENT_TOKEN }}
       UI_LOGIN_URL: https://thedappled.com/testing/ui-automation/login
       UI_SIGNUP_URL: https://thedappled.com/testing/ui-automation/signup
       PAGE_OBJECTS_ASSIGNMENT_TOKEN: ${{ secrets.PAGE_OBJECTS_ASSIGNMENT_TOKEN }}
@@ -48,6 +50,8 @@ jobs:
       run: |
         required_vars=(
           ASSIGNMENT_TOKEN
+          ASSIGNMENT_TOKEN_ANNOT
+          PARALLEL_RUNS_ASSIGNMENT_TOKEN
           DEMO_EMAIL
           DEMO_PASSWORD
           INVALID_DEMO_PASSWORD
@@ -80,8 +84,25 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
 
+    - name: Generate advanced annotations JSON report
+      if: matrix.shard == 1
+      env:
+        PLAYWRIGHT_JSON_OUTPUT_NAME: results.json
+      run: >-
+        npx playwright test e2e/07-advanced-annotations/advanced.spec.ts
+        --project=chromium --project=firefox --project=mobile-chrome
+        --grep "@fast|@slow" --reporter=json
+
     - name: Run Playwright Tests
       run: npx playwright test --shard=${{ matrix.shard }}/2
+
+    - uses: actions/upload-artifact@v5
+      if: ${{ matrix.shard == 1 && !cancelled() }}
+      with:
+        name: advanced-annotations-results
+        path: results.json
+        if-no-files-found: error
+        retention-days: 30
 
     - uses: actions/upload-artifact@v5
       if: ${{ !cancelled() }}

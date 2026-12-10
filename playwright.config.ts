@@ -27,7 +27,13 @@ export default defineConfig<MyOptions>({
     },
     {
       name: 'webkit',
+      testIgnore: '**/07-advanced-annotations/**/*.spec.ts',
       use: { ...devices['Desktop Safari'], currency: 'USD' },
+    },
+    {
+      name: 'mobile-chrome',
+      testMatch: '**/07-advanced-annotations/**/*.spec.ts',
+      use: { ...devices['Pixel 7'], currency: 'USD' },
     },
   ],
 });
