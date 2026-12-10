@@ -2,14 +2,12 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\node_modules\\@playwright\\test\\cli.js",
       "test",
-      "--workers=2",
-      "--shard=1/2",
-      "--reporter=json"
+      "--max-failures=1"
     ],
-    "configFile": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\playwright.config.ts",
-    "rootDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+    "configFile": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\playwright.config.ts",
+    "rootDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": true,
@@ -18,45 +16,75 @@
     "globalTimeout": 0,
     "grep": {},
     "grepInvert": null,
-    "maxFailures": 0,
+    "maxFailures": 1,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 1
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Admin/Documents/PlaywrightInstallation/test-results",
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "id": "usd",
-        "name": "usd",
-        "testDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
         "testIgnore": [],
         "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
         ],
         "timeout": 60000
       },
       {
-        "outputDir": "C:/Users/Admin/Documents/PlaywrightInstallation/test-results",
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "id": "eu",
-        "name": "eu",
-        "testDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
         "testIgnore": [],
         "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
+        "testIgnore": [
+          "**/07-advanced-annotations/**/*.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/07-advanced-annotations/**/*.spec.ts"
         ],
         "timeout": 60000
       }
@@ -65,95 +93,3164 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\test-results",
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "name": "usd",
-        "testDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
-        "snapshotDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
+        "name": "chromium",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
         "testIgnore": [],
-        "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
-        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
         "use": {
           "baseURL": "https://thedappled.com",
           "trace": "on-first-retry",
           "headless": true,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
           "currency": "USD"
         },
         "dependencies": [],
         "ignoreSnapshots": false,
-        "__projectId": "usd"
+        "__projectId": "chromium"
       },
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\test-results",
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "name": "eu",
-        "testDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
-        "snapshotDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
+        "name": "firefox",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
         "testIgnore": [],
-        "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
-        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
         "use": {
           "baseURL": "https://thedappled.com",
           "trace": "on-first-retry",
           "headless": true,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
           "currency": "EUR"
         },
         "dependencies": [],
         "ignoreSnapshots": false,
-        "__projectId": "eu"
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "testIgnore": "**/07-advanced-annotations/**/*.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://thedappled.com",
+          "trace": "on-first-retry",
+          "headless": true,
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "currency": "USD"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile-chrome",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/07-advanced-annotations/**/*.spec.ts",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://thedappled.com",
+          "trace": "on-first-retry",
+          "headless": true,
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium",
+          "currency": "USD"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile-chrome"
       }
     ],
     "quiet": false,
     "reporter": [
       [
-        "json"
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "shard.json"
+        }
       ]
     ],
     "reportSlowTests": {
       "max": 5,
       "threshold": 300000
     },
-    "shard": {
-      "current": 1,
-      "total": 2
-    },
+    "shard": null,
     "tags": [],
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
     "version": "1.65.1",
-    "workers": 2,
+    "workers": 1,
     "webServer": null
   },
   "suites": [
     {
-      "title": "checkout.spec.ts",
-      "file": "checkout.spec.ts",
+      "title": "01-framework-setup\\envtests.spec.ts",
+      "file": "01-framework-setup/envtests.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sign in with environment credentials",
+          "file": "01-framework-setup/envtests.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "valid credentials show the success message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3771,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:27.885Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3849,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:32:39.914Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3803,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:08.059Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "57feaf0bfdaf9d8d738e-919549ab4a142d890059",
+              "file": "01-framework-setup/envtests.spec.ts",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "an invalid password shows the error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3049,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:31.837Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3516,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:32:44.564Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3241,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:12.123Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "57feaf0bfdaf9d8d738e-49d363e7ce5d9147528d",
+              "file": "01-framework-setup/envtests.spec.ts",
+              "line": 16,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "01-framework-setup\\playwright-docs.spec.ts",
+      "file": "01-framework-setup/playwright-docs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 760,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:30:34.909Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2585,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:32:48.103Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1354,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:35:15.385Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "609655287f4ea76b81ab-e46b703e3599bdb78f2f",
+          "file": "01-framework-setup/playwright-docs.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "02-ui-automation\\Signin.spec.ts",
+      "file": "02-ui-automation/Signin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Valid login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:30:35.687Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3619,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:32:50.711Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3549,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:35:16.759Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7b4572cfa4db2ee05f0e-e2f56719c392f12e2140",
+          "file": "02-ui-automation/Signin.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "Invalid login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2543,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:30:38.515Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2972,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:32:54.343Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3102,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:35:20.319Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7b4572cfa4db2ee05f0e-e518659c66f0e8ac3ca0",
+          "file": "02-ui-automation/Signin.spec.ts",
+          "line": 24,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "02-ui-automation\\Signup.spec.ts",
+      "file": "02-ui-automation/Signup.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sign up",
+          "file": "02-ui-automation/Signup.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Empty form shows all five field errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3007,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:41.076Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2699,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:32:57.337Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3156,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:23.443Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1e1f052c527d0438997b-473436858cca21a936e0",
+              "file": "02-ui-automation/Signup.spec.ts",
+              "line": 6,
+              "column": 5
+            },
+            {
+              "title": "Mismatched passwords show an error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2600,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:44.094Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:33:00.049Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3326,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:26.610Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1e1f052c527d0438997b-1ef507a4d9514f882976",
+              "file": "02-ui-automation/Signup.spec.ts",
+              "line": 18,
+              "column": 5
+            },
+            {
+              "title": "Valid details and terms show the success message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2490,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:46.706Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2980,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:33:02.981Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3233,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:29.948Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1e1f052c527d0438997b-54db72e6b80c0fe5cde4",
+              "file": "02-ui-automation/Signup.spec.ts",
+              "line": 35,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-page-objects-fixtures\\checkout.spec.ts",
+      "file": "03-page-objects-fixtures/checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "checkout uses the page-object fixture flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5922,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:30:49.225Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6713,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:33:05.998Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7132,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:35:33.212Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95ae9973c475c4d7bcb1-2bc1565f3b3ce2e6c264",
+          "file": "03-page-objects-fixtures/checkout.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "04-playwright-annotations\\annotations.spec.ts",
+      "file": "04-playwright-annotations/annotations.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "annotations practice page",
+          "file": "04-playwright-annotations/annotations.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "SAVE10 takes 10% off",
+              "ok": true,
+              "tags": [
+                "practice",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "issue",
+                      "description": "SAVE10 gives 20% off",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 9,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "fail",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6059,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n\n    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39",
+                        "location": {
+                          "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                          "column": 39,
+                          "line": 23
+                        },
+                        "snippet": " \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "column": 39,
+                            "line": 23
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n\n\n \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {\n\u001b[2m    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:30:55.167Z",
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "SAVE10 gives 20% off",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 9,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "fail",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results\\04-playwright-annotations--6a5c7-ce-page-SAVE10-takes-10-off-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "column": 39,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "issue",
+                      "description": "SAVE10 gives 20% off",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 9,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "fail",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6874,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n\n    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39",
+                        "location": {
+                          "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                          "column": 39,
+                          "line": 23
+                        },
+                        "snippet": " \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "column": 39,
+                            "line": 23
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m64\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$64.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$64.00\"\u001b[22m\n\n\n \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {\n\u001b[2m    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:33:12.737Z",
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "SAVE10 gives 20% off",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 9,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "fail",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results\\04-playwright-annotations--6a5c7-ce-page-SAVE10-takes-10-off-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "column": 39,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "issue",
+                      "description": "SAVE10 gives 20% off",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 9,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "fail",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6670,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m80\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$80.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$80.00\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m80\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$80.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$80.00\"\u001b[22m\n\n    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39",
+                        "location": {
+                          "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                          "column": 39,
+                          "line": 23
+                        },
+                        "snippet": " \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "column": 39,
+                            "line": 23
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('order-total')\nExpected: \u001b[32m\"$\u001b[7m72\u001b[27m.00\"\u001b[39m\nReceived: \u001b[31m\"$\u001b[7m80\u001b[27m.00\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('order-total') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('order-total')\u001b[22m\n\u001b[2m    14 × locator resolved to <dd data-testid=\"order-total\">$80.00</dd>\u001b[22m\n\u001b[2m       - unexpected value \"$80.00\"\u001b[22m\n\n\n \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m practice\u001b[33m.\u001b[39mcouponApply\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(practice\u001b[33m.\u001b[39morderTotal)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'$72.00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m   test(\u001b[32m'export CSV'\u001b[39m\u001b[33m,\u001b[39m {\n\u001b[2m    at C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts:23:39\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:40.365Z",
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "SAVE10 gives 20% off",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 9,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "fail",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results\\04-playwright-annotations--6a5c7-ce-page-SAVE10-takes-10-off-webkit\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "column": 39,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ed70ee7c45a1ae7209e2-d3a73f15ff5ce9b0d7d2",
+              "file": "04-playwright-annotations/annotations.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "export CSV",
+              "ok": true,
+              "tags": [
+                "practice",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 31,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 41398,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:01.244Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 31,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 31,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 41749,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:33:19.633Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 31,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 31,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 42349,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:35:47.070Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 31,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ed70ee7c45a1ae7209e2-abdeb17d1b21d8793be2",
+              "file": "04-playwright-annotations/annotations.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "dark-mode export",
+              "ok": true,
+              "tags": [
+                "practice",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 39,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:42.670Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 39,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 39,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:01.410Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 39,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 39,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:36:29.447Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 39,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ed70ee7c45a1ae7209e2-c453394d43df681cb371",
+              "file": "04-playwright-annotations/annotations.spec.ts",
+              "line": 39,
+              "column": 8
+            },
+            {
+              "title": "copy link",
+              "ok": true,
+              "tags": [
+                "practice",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "browser",
+                      "description": "chromium"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 993,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:42.671Z",
+                      "annotations": [
+                        {
+                          "type": "browser",
+                          "description": "chromium"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "browser",
+                      "description": "firefox"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1254,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:01.399Z",
+                      "annotations": [
+                        {
+                          "type": "browser",
+                          "description": "firefox"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Clipboard is not supported on WebKit",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                        "line": 50,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 3867,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:36:29.448Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Clipboard is not supported on WebKit",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\04-playwright-annotations\\annotations.spec.ts",
+                            "line": 50,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ed70ee7c45a1ae7209e2-622ee995da2451fe777b",
+              "file": "04-playwright-annotations/annotations.spec.ts",
+              "line": 45,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05-cross-browser\\cross-browser.spec.ts",
+      "file": "05-cross-browser/cross-browser.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "shop checkout works in each browser project",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "browser",
+                  "description": "chromium"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5232,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:31:43.691Z",
+                  "annotations": [
+                    {
+                      "type": "browser",
+                      "description": "chromium"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "browser",
+                  "description": "firefox"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5752,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:02.672Z",
+                  "annotations": [
+                    {
+                      "type": "browser",
+                      "description": "firefox"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "browser",
+                  "description": "webkit"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9567,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:36:33.413Z",
+                  "annotations": [
+                    {
+                      "type": "browser",
+                      "description": "webkit"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a2a149b8095675095855-ce11237317b31dc38d97",
+          "file": "05-cross-browser/cross-browser.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "06-advanced-fixtures\\advanced-fixtures.spec.ts",
+      "file": "06-advanced-fixtures/advanced-fixtures.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "uses a worker-scoped account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "USD"
+                },
+                {
+                  "type": "account",
+                  "description": "worker-1@lab.test"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12221,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Worker setup started\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:32:14.242Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "USD"
+                    },
+                    {
+                      "type": "account",
+                      "description": "worker-1@lab.test"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "EUR"
+                },
+                {
+                  "type": "account",
+                  "description": "worker-3@lab.test"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14301,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Worker setup started\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:39.196Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "EUR"
+                    },
+                    {
+                      "type": "account",
+                      "description": "worker-3@lab.test"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "USD"
+                },
+                {
+                  "type": "account",
+                  "description": "worker-5@lab.test"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15470,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Worker setup started\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:37:26.401Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "USD"
+                    },
+                    {
+                      "type": "account",
+                      "description": "worker-5@lab.test"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86a1e6bad353ed375101-f469956dc626b17cde8c",
+          "file": "06-advanced-fixtures/advanced-fixtures.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "prices use the configured project currency",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "USD"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12637,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:32:26.640Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "USD"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "EUR"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12511,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:54.561Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "EUR"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "currency",
+                  "description": "USD"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14892,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:37:42.441Z",
+                  "annotations": [
+                    {
+                      "type": "currency",
+                      "description": "USD"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "console",
+                      "contentType": "text/plain",
+                      "body": ""
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86a1e6bad353ed375101-9d3a5a4af7455cfaef05",
+          "file": "06-advanced-fixtures/advanced-fixtures.spec.ts",
+          "line": 12,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "07-advanced-annotations\\advanced.spec.ts",
+      "file": "07-advanced-annotations/advanced.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Open advanced annotations practice page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:31:53.583Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1129,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:14.475Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chrome",
+              "projectName": "mobile-chrome",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1427,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:38:04.908Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69db5f23f4cd8e78cbbe-4a911ecb083cc770425c",
+          "file": "07-advanced-annotations/advanced.spec.ts",
+          "line": 88,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Charts",
+          "file": "07-advanced-annotations/advanced.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "revenue chart shows 6 months",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 848,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:48.945Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Charts need desktop Chromium",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 7,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:08.453Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Charts need desktop Chromium",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 7,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Charts need desktop Chromium",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 7,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 4,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:58.196Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Charts need desktop Chromium",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 7,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-abfba49af4e101d429b5",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 16,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Settings",
+          "file": "07-advanced-annotations/advanced.spec.ts",
+          "line": 22,
+          "column": 6,
+          "specs": [
+            {
+              "title": "turn on email alerts",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 931,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:49.805Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1330,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:08.465Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "description": "Settings are not on mobile yet",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 25,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 579,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:58.263Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "description": "Settings are not on mobile yet",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 25,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-eff54e91bcb1de91a156",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 29,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Reports",
+          "file": "07-advanced-annotations/advanced.spec.ts",
+          "line": 37,
+          "column": 6,
+          "specs": [
+            {
+              "title": "daily summary @fast",
+              "ok": true,
+              "tags": [
+                "fast"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "issue",
+                      "description": "https://github.com/you/app/issues/58",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "owner",
+                      "description": "reports team",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "_runId",
+                      "description": "1796927511832"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1088,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:50.747Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "issue",
+                          "description": "https://github.com/you/app/issues/58",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "owner",
+                          "description": "reports team",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "_runId",
+                          "description": "1796927511832"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "issue",
+                      "description": "https://github.com/you/app/issues/58",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "owner",
+                      "description": "reports team",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "_runId",
+                      "description": "1796927650990"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1195,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:09.807Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "issue",
+                          "description": "https://github.com/you/app/issues/58",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "owner",
+                          "description": "reports team",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "_runId",
+                          "description": "1796927650990"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "issue",
+                      "description": "https://github.com/you/app/issues/58",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "owner",
+                      "description": "reports team",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 49,
+                        "column": 3
+                      }
+                    },
+                    {
+                      "type": "_runId",
+                      "description": "1796927880991"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1883,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:59.134Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "issue",
+                          "description": "https://github.com/you/app/issues/58",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "owner",
+                          "description": "reports team",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 49,
+                            "column": 3
+                          }
+                        },
+                        {
+                          "type": "_runId",
+                          "description": "1796927880991"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-aa10f736a31b53464166",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "weekly report @slow",
+              "ok": true,
+              "tags": [
+                "slow"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 901,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:51.846Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1074,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:11.018Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2260,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:38:01.059Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-0243aab936f1f526155b",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "full year report @slow",
+              "ok": true,
+              "tags": [
+                "slow"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 814,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:52.757Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2353,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:12.108Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1522,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:38:03.348Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-a2f68d0a13aa7eaab01f",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "export to PDF",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 81,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:53.583Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 81,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 81,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:14.483Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 81,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "category",
+                      "description": "report",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 37,
+                        "column": 6
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                        "line": 81,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:38:04.900Z",
+                      "annotations": [
+                        {
+                          "type": "category",
+                          "description": "report",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 37,
+                            "column": 6
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\07-advanced-annotations\\advanced.spec.ts",
+                            "line": 81,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "69db5f23f4cd8e78cbbe-af738fbdaa3cec10c921",
+              "file": "07-advanced-annotations/advanced.spec.ts",
+              "line": 81,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "08-parallel-runs\\checkout.spec.ts",
+      "file": "08-parallel-runs/checkout.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
           "title": "Checkout",
-          "file": "checkout.spec.ts",
-          "line": 18,
+          "file": "08-parallel-runs/checkout.spec.ts",
+          "line": 4,
           "column": 6,
           "specs": [
             {
@@ -167,32 +3264,114 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                        "line": 18,
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
                         "column": 6
                       }
                     }
                   ],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
                   "results": [
                     {
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1666,
+                      "duration": 900,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:40.275Z",
+                      "startTime": "2026-12-10T18:31:54.532Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                            "line": 18,
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1017,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:15.624Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3957,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:36:43.050Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
                             "column": 6
                           }
                         }
@@ -203,95 +3382,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "25ab1bfc84c57e3e3a45-24ecb33abbaadf2292cf",
-              "file": "checkout.spec.ts",
-              "line": 21,
+              "id": "c92c40905ef73a4c535b-ae19df561f5e172d5b21",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 7,
               "column": 3
             },
             {
-              "title": "payment goes through",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 60000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                        "line": 18,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "failed",
-                      "duration": 6592,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts:34:8",
-                        "location": {
-                          "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                          "column": 8,
-                          "line": 34
-                        },
-                        "snippet": " \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-payment'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Paid'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m\n \u001b[90m 37 |\u001b[39m   test(\u001b[32m'order is confirmed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                            "column": 8,
-                            "line": 34
-                          },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  32 |\n  33 |     await expect(page.getByTestId('checkout-payment'))\n> 34 |       .toHaveText('Paid');\n     |        ^\n  35 |   });\n  36 |\n  37 |   test('order is confirmed', async ({ page }) => {\n    at C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts:34:8"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-06T18:33:42.190Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                            "line": 18,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\test-results\\checkout-Checkout-payment-goes-through-usd\\error-context.md"
-                        }
-                      ],
-                      "errorLocation": {
-                        "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                        "column": 8,
-                        "line": 34
-                      }
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "25ab1bfc84c57e3e3a45-dba71f1c07f737d31ffd",
-              "file": "checkout.spec.ts",
-              "line": 28,
-              "column": 3
-            },
-            {
-              "title": "order is confirmed",
+              "title": "payment reports service unavailable",
               "ok": true,
               "tags": [],
               "tests": [
@@ -301,36 +3398,261 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e\\checkout.spec.ts",
-                        "line": 18,
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
                         "column": 6
                       }
                     }
                   ],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1240,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:49.078Z",
-                      "annotations": [],
+                      "startTime": "2026-12-10T18:31:55.442Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
                       "attachments": []
                     }
                   ],
-                  "status": "skipped"
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2071,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:16.653Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4027,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:36:47.047Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "id": "25ab1bfc84c57e3e3a45-bcccd3cec69cff4e0774",
-              "file": "checkout.spec.ts",
-              "line": 37,
+              "id": "c92c40905ef73a4c535b-6aebc979f00b05f55841",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "confirmation stays pending after payment fails",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1140,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:31:56.690Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1118,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:18.733Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3024,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:36:51.111Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c92c40905ef73a4c535b-35c8ed5f3ea7021bf5a1",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 25,
               "column": 3
             }
           ]
@@ -338,8 +3660,8 @@
       ]
     },
     {
-      "title": "orders.spec.ts",
-      "file": "orders.spec.ts",
+      "title": "08-parallel-runs\\orders.spec.ts",
+      "file": "08-parallel-runs/orders.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
@@ -353,27 +3675,93 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-df63f0b7cd32b239fd68"
+                  "description": "order-a450d17713dc3a3513d7-120b3cf709e5ccb58233"
                 }
               ],
               "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
+              "projectId": "chromium",
+              "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3032,
+                  "duration": 974,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T18:33:40.291Z",
+                  "startTime": "2026-12-10T18:31:57.846Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-df63f0b7cd32b239fd68"
+                      "description": "order-a450d17713dc3a3513d7-120b3cf709e5ccb58233"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-7206815f44dbd96ecdf4"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1277,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:19.873Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-7206815f44dbd96ecdf4"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-daa0e2da4a58667a559c"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3741,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:36:54.194Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-daa0e2da4a58667a559c"
                     }
                   ],
                   "attachments": []
@@ -382,24 +3770,134 @@
               "status": "expected"
             }
           ],
-          "id": "de3f15501f825e0a6f88-df63f0b7cd32b239fd68",
-          "file": "orders.spec.ts",
-          "line": 4,
+          "id": "a450d17713dc3a3513d7-120b3cf709e5ccb58233",
+          "file": "08-parallel-runs/orders.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "create another order",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-df016597eaea14036e0b"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1068,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:31:58.829Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-df016597eaea14036e0b"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-1b82d48b05fce7723dfb"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1274,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:34:21.161Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-1b82d48b05fce7723dfb"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-27ebc390f8309bf8b500"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3797,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T18:36:57.970Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-27ebc390f8309bf8b500"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a450d17713dc3a3513d7-df016597eaea14036e0b",
+          "file": "08-parallel-runs/orders.spec.ts",
+          "line": 23,
           "column": 1
         }
       ]
     },
     {
-      "title": "reports.spec.ts",
-      "file": "reports.spec.ts",
+      "title": "08-parallel-runs\\reports.spec.ts",
+      "file": "08-parallel-runs/reports.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
           "title": "Parallel reports",
-          "file": "reports.spec.ts",
-          "line": 4,
+          "file": "08-parallel-runs/reports.spec.ts",
+          "line": 5,
           "column": 6,
           "specs": [
             {
@@ -411,19 +3909,65 @@
                   "timeout": 60000,
                   "annotations": [],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3775,
+                      "duration": 3306,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:43.573Z",
+                      "startTime": "2026-12-10T18:31:59.910Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3693,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:22.453Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5805,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:01.795Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -431,9 +3975,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "d2ea609703bae19dcdce-4414c3a5b6a369fff25f",
-              "file": "reports.spec.ts",
-              "line": 8,
+              "id": "611e1167cd6f02c83519-563560aa3ccd01f977b6",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
               "column": 5
             },
             {
@@ -445,19 +3989,65 @@
                   "timeout": 60000,
                   "annotations": [],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3949,
+                      "duration": 3338,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:47.375Z",
+                      "startTime": "2026-12-10T18:32:03.232Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3655,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:26.163Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6880,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:07.622Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -465,9 +4055,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "d2ea609703bae19dcdce-15b1c1d0e4af850e8ffa",
-              "file": "reports.spec.ts",
-              "line": 8,
+              "id": "611e1167cd6f02c83519-3c9d88d2d6a9660e2a0a",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
               "column": 5
             },
             {
@@ -479,19 +4069,65 @@
                   "timeout": 60000,
                   "annotations": [],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3577,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:32:06.586Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
                   "results": [
                     {
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5224,
+                      "duration": 4178,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:49.905Z",
+                      "startTime": "2026-12-10T18:34:29.831Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5488,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:14.521Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -499,9 +4135,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "d2ea609703bae19dcdce-a72ca856be5e4aecdc6e",
-              "file": "reports.spec.ts",
-              "line": 8,
+              "id": "611e1167cd6f02c83519-3458dc7c27bc99b46a98",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
               "column": 5
             },
             {
@@ -513,19 +4149,65 @@
                   "timeout": 60000,
                   "annotations": [],
                   "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5338,
+                      "duration": 3461,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-06T18:33:51.351Z",
+                      "startTime": "2026-12-10T18:32:10.181Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4132,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:34:34.024Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5231,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T18:37:20.035Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -533,9 +4215,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "d2ea609703bae19dcdce-5835635537e5ce5e0aaa",
-              "file": "reports.spec.ts",
-              "line": 8,
+              "id": "611e1167cd6f02c83519-3b3c6182bcc2b5d70586",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
               "column": 5
             }
           ]
@@ -545,11 +4227,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-06T18:33:39.028Z",
-    "duration": 17823.846999999998,
-    "expected": 6,
-    "skipped": 1,
-    "unexpected": 1,
+    "startTime": "2026-12-10T18:30:27.232Z",
+    "duration": 459240.79,
+    "expected": 86,
+    "skipped": 10,
+    "unexpected": 0,
     "flaky": 0
   }
 }

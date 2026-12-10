@@ -11,6 +11,9 @@
   "include": [
     "e2e/**/*.ts",
     "fixture/**/*.ts",
-    "playwright.config.ts"
-, "pages/practice-page.ts"  ]
+    "playwright.config.ts",
+    "playwright.stop.config.ts",
+    "report-tests/**/*.ts",
+    "pages/practice-page.ts"
+  ]
 }

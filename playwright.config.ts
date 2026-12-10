@@ -10,7 +10,10 @@ export default defineConfig<MyOptions>({
   maxFailures: process.env.CI ? 10 : undefined,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  reporter: 'html',
+  reporter: [
+    ['html'],
+    ['json', { outputFile: 'shard.json' }]
+  ],
   use: {
     baseURL: requiredEnv('BASE_URL'),
     trace: 'on-first-retry',

@@ -5,6 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
+    "test:json": "playwright test --shard=1/2",
+    "test:stop": "playwright test --config=playwright.stop.config.ts",
     "test:list": "playwright test --list",
     "typecheck": "tsc --noEmit"
   },

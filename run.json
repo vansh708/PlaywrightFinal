@@ -2,14 +2,12 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\node_modules\\@playwright\\test\\cli.js",
       "test",
-      "e2e/orders.spec.ts",
-      "--workers=2",
-      "--reporter=json"
+      "e2e/08-parallel-runs"
     ],
-    "configFile": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\playwright.config.ts",
-    "rootDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+    "configFile": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\playwright.config.ts",
+    "rootDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": true,
@@ -20,43 +18,73 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 1
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Admin/Documents/PlaywrightInstallation/test-results",
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "id": "usd",
-        "name": "usd",
-        "testDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
         "testIgnore": [],
         "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
         ],
         "timeout": 60000
       },
       {
-        "outputDir": "C:/Users/Admin/Documents/PlaywrightInstallation/test-results",
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "id": "eu",
-        "name": "eu",
-        "testDir": "C:/Users/Admin/Documents/PlaywrightInstallation/e2e",
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
         "testIgnore": [],
         "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
+        "testIgnore": [
+          "**/07-advanced-annotations/**/*.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "C:/Users/Admin/Desktop/newAssignment/Playwrightlearning-main/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/07-advanced-annotations/**/*.spec.ts"
         ],
         "timeout": 60000
       }
@@ -65,66 +93,167 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\test-results",
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "name": "usd",
-        "testDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
-        "snapshotDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
+        "name": "chromium",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
         "testIgnore": [],
-        "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
-        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
         "use": {
           "baseURL": "https://thedappled.com",
           "trace": "on-first-retry",
           "headless": true,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
           "currency": "USD"
         },
         "dependencies": [],
         "ignoreSnapshots": false,
-        "__projectId": "usd"
+        "__projectId": "chromium"
       },
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\test-results",
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
-        "name": "eu",
-        "testDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
-        "snapshotDir": "C:\\Users\\Admin\\Documents\\PlaywrightInstallation\\e2e",
+        "name": "firefox",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
         "testIgnore": [],
-        "testMatch": [
-          "**/reports.spec.ts",
-          "**/orders.spec.ts",
-          "**/checkout.spec.ts"
-        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
         "use": {
           "baseURL": "https://thedappled.com",
           "trace": "on-first-retry",
           "headless": true,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
           "currency": "EUR"
         },
         "dependencies": [],
         "ignoreSnapshots": false,
-        "__projectId": "eu"
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "testIgnore": "**/07-advanced-annotations/**/*.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://thedappled.com",
+          "trace": "on-first-retry",
+          "headless": true,
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "currency": "USD"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile-chrome",
+        "testDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "snapshotDir": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/07-advanced-annotations/**/*.spec.ts",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://thedappled.com",
+          "trace": "on-first-retry",
+          "headless": true,
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium",
+          "currency": "USD"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile-chrome"
       }
     ],
     "quiet": false,
     "reporter": [
       [
-        "json"
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "run.json"
+        }
       ]
     ],
     "reportSlowTests": {
@@ -136,13 +265,432 @@
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
     "version": "1.65.1",
-    "workers": 2,
+    "workers": 1,
     "webServer": null
   },
   "suites": [
     {
-      "title": "orders.spec.ts",
-      "file": "orders.spec.ts",
+      "title": "08-parallel-runs\\checkout.spec.ts",
+      "file": "08-parallel-runs/checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout",
+          "file": "08-parallel-runs/checkout.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "cart is ready",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1114,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:34.153Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2630,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:54.209Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2582,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:19.289Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c92c40905ef73a4c535b-ae19df561f5e172d5b21",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 7,
+              "column": 3
+            },
+            {
+              "title": "payment reports service unavailable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 936,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:35.488Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1345,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:57.910Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2425,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:22.200Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c92c40905ef73a4c535b-6aebc979f00b05f55841",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "confirmation stays pending after payment fails",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1102,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:36.443Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1227,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:59.270Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                        "line": 4,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1964,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:24.635Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\Admin\\Desktop\\newAssignment\\Playwrightlearning-main\\e2e\\08-parallel-runs\\checkout.spec.ts",
+                            "line": 4,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c92c40905ef73a4c535b-35c8ed5f3ea7021bf5a1",
+              "file": "08-parallel-runs/checkout.spec.ts",
+              "line": 25,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "08-parallel-runs\\orders.spec.ts",
+      "file": "08-parallel-runs/orders.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
@@ -156,27 +704,27 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-df63f0b7cd32b239fd68"
+                  "description": "order-a450d17713dc3a3513d7-120b3cf709e5ccb58233"
                 }
               ],
               "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
+              "projectId": "chromium",
+              "projectName": "chromium",
               "results": [
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3021,
+                  "duration": 1172,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T18:55:54.541Z",
+                  "startTime": "2026-12-10T17:04:37.571Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-df63f0b7cd32b239fd68"
+                      "description": "order-a450d17713dc3a3513d7-120b3cf709e5ccb58233"
                     }
                   ],
                   "attachments": []
@@ -189,27 +737,60 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-61d08cd933acca6ed2fd"
+                  "description": "order-a450d17713dc3a3513d7-7206815f44dbd96ecdf4"
                 }
               ],
               "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1567,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T17:05:00.517Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-7206815f44dbd96ecdf4"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-daa0e2da4a58667a559c"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
               "results": [
                 {
                   "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1790,
+                  "duration": 2022,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T18:55:58.740Z",
+                  "startTime": "2026-12-10T17:05:26.625Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-61d08cd933acca6ed2fd"
+                      "description": "order-a450d17713dc3a3513d7-daa0e2da4a58667a559c"
                     }
                   ],
                   "attachments": []
@@ -218,9 +799,9 @@
               "status": "expected"
             }
           ],
-          "id": "de3f15501f825e0a6f88-df63f0b7cd32b239fd68",
-          "file": "orders.spec.ts",
-          "line": 4,
+          "id": "a450d17713dc3a3513d7-120b3cf709e5ccb58233",
+          "file": "08-parallel-runs/orders.spec.ts",
+          "line": 5,
           "column": 1
         },
         {
@@ -233,27 +814,27 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-a5079e0f43652f526dc4"
+                  "description": "order-a450d17713dc3a3513d7-df016597eaea14036e0b"
                 }
               ],
               "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
+              "projectId": "chromium",
+              "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3221,
+                  "duration": 939,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T18:55:54.566Z",
+                  "startTime": "2026-12-10T17:04:38.754Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-a5079e0f43652f526dc4"
+                      "description": "order-a450d17713dc3a3513d7-df016597eaea14036e0b"
                     }
                   ],
                   "attachments": []
@@ -266,27 +847,60 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-37196bcf1932b6f088de"
+                  "description": "order-a450d17713dc3a3513d7-1b82d48b05fce7723dfb"
                 }
               ],
               "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
+              "projectId": "firefox",
+              "projectName": "firefox",
               "results": [
                 {
-                  "workerIndex": 3,
-                  "parallelIndex": 1,
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1691,
+                  "duration": 1317,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T18:55:59.082Z",
+                  "startTime": "2026-12-10T17:05:02.098Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-37196bcf1932b6f088de"
+                      "description": "order-a450d17713dc3a3513d7-1b82d48b05fce7723dfb"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-a450d17713dc3a3513d7-27ebc390f8309bf8b500"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2368,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T17:05:28.657Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-a450d17713dc3a3513d7-27ebc390f8309bf8b500"
                     }
                   ],
                   "attachments": []
@@ -295,19 +909,356 @@
               "status": "expected"
             }
           ],
-          "id": "de3f15501f825e0a6f88-a5079e0f43652f526dc4",
-          "file": "orders.spec.ts",
-          "line": 20,
+          "id": "a450d17713dc3a3513d7-df016597eaea14036e0b",
+          "file": "08-parallel-runs/orders.spec.ts",
+          "line": 23,
           "column": 1
+        }
+      ]
+    },
+    {
+      "title": "08-parallel-runs\\reports.spec.ts",
+      "file": "08-parallel-runs/reports.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Parallel reports",
+          "file": "08-parallel-runs/reports.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "daily report",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3295,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:39.707Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3772,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:03.436Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4499,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:31.041Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "611e1167cd6f02c83519-563560aa3ccd01f977b6",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
+              "column": 5
+            },
+            {
+              "title": "weekly report",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3460,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:43.018Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3697,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:07.228Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4398,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:35.551Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "611e1167cd6f02c83519-3c9d88d2d6a9660e2a0a",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
+              "column": 5
+            },
+            {
+              "title": "monthly report",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3434,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:46.497Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3747,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:10.940Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4435,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:39.968Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "611e1167cd6f02c83519-3458dc7c27bc99b46a98",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
+              "column": 5
+            },
+            {
+              "title": "yearly report",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3635,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:04:49.949Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3607,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:14.703Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4463,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T17:05:44.417Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "611e1167cd6f02c83519-3b3c6182bcc2b5d70586",
+              "file": "08-parallel-runs/reports.spec.ts",
+              "line": 9,
+              "column": 5
+            }
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-06T18:55:53.442Z",
-    "duration": 7682.705,
-    "expected": 4,
+    "startTime": "2026-12-10T17:04:33.589Z",
+    "duration": 75355.76000000001,
+    "expected": 27,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

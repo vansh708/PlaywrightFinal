@@ -36,6 +36,8 @@ jobs:
       SIGNUP_EMAIL: ${{ secrets.DEMO_EMAIL }}
       SIGNUP_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
       SIGNUP_MISMATCHED_PASSWORD: ${{ secrets.SIGNUP_MISMATCHED_PASSWORD }}
+      
+
 
     steps:
 
