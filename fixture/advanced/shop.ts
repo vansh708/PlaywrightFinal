@@ -52,6 +52,9 @@ export const shopTest = base.extend<
     await use(page);
   },
 
+  
+
+
   forEachWorker: [
     async ({}, use) => {
       console.log('Worker setup started');
